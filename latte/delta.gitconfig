@@ -1,0 +1,23 @@
+# Delta theme for themectl — catppuccin/latte
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    light = true
+    syntax-theme = Catppuccin Latte
+
+    minus-style                   = syntax "#f4d0d9"
+    minus-emph-style              = syntax "#ecb0c0"
+    plus-style                    = syntax "#cfe8cf"
+    plus-emph-style               = syntax "#b0dcb0"
+
+    line-numbers-minus-style      = "#d20f39"
+    line-numbers-plus-style       = "#40a02b"
+    line-numbers-zero-style       = "#8c8fa1"
+    line-numbers-left-style       = "#8c8fa1"
+    line-numbers-right-style      = "#8c8fa1"
+
+    file-style                    = "#4c4f69"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#1e66f5" box ul
+    hunk-header-line-number-style = "#1e66f5"
+    commit-decoration-style       = bold box ul "#1e66f5"

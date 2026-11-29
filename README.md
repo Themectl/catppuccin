@@ -22,7 +22,8 @@ is bundled here.
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, zed, vscode | theme name only |
+| ghostty, helix, vscode | theme name only |
+| zed | [catppuccin/zed](https://github.com/catppuccin/zed) |
 | eza | [catppuccin/eza](https://github.com/catppuccin/eza) |
 | yazi | [catppuccin/yazi](https://github.com/catppuccin/yazi) |
 | rio | [catppuccin/rio](https://github.com/catppuccin/rio) |

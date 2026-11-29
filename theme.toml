@@ -4,7 +4,7 @@
 appearance = "dark"
 
 [defaults.zed]
-extensions = ["github.com/catppuccin/zed", "github.com/catppuccin/zed-icons"]
+source = "https://raw.githubusercontent.com/catppuccin/zed/v0.2.27/themes/catppuccin-no-italics-mauve.json"
 
 [defaults.vscode]
 extensions = ["Catppuccin.catppuccin-vsc", "Catppuccin.catppuccin-vsc-icons"]
@@ -13,7 +13,7 @@ extensions = ["Catppuccin.catppuccin-vsc", "Catppuccin.catppuccin-vsc-icons"]
 wallpaper_sources = ["catppuccin/mocha"]
 ghostty = { theme = "Catppuccin Frappe" }
 helix = { theme = "catppuccin_frappe" }
-zed = { theme = "Catppuccin Frappé - No Italics", icon_theme = "Catppuccin Frappé" }
+zed = { theme = "Catppuccin Frappé - No Italics" }
 vscode = { theme = "Catppuccin Frappé", icon_theme = "catppuccin-frappe" }
 eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/frappe/catppuccin-frappe-blue.yml" }
 yazi = { url = "https://github.com/catppuccin/yazi/raw/refs/heads/main/themes/frappe/catppuccin-frappe-blue.toml" }
@@ -47,7 +47,7 @@ bright_white = "#a5adce"
 appearance = "light"
 ghostty = { theme = "Catppuccin Latte" }
 helix = { theme = "catppuccin_latte" }
-zed = { theme = "Catppuccin Latte - No Italics", icon_theme = "Catppuccin Latte" }
+zed = { theme = "Catppuccin Latte - No Italics" }
 vscode = { theme = "Catppuccin Latte", icon_theme = "catppuccin-latte" }
 eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/latte/catppuccin-latte-blue.yml" }
 yazi = { url = "https://github.com/catppuccin/yazi/raw/refs/heads/main/themes/latte/catppuccin-latte-blue.toml" }
@@ -81,7 +81,7 @@ bright_white = "#bcc0cc"
 wallpaper_sources = ["catppuccin/mocha"]
 ghostty = { theme = "Catppuccin Macchiato" }
 helix = { theme = "catppuccin_macchiato" }
-zed = { theme = "Catppuccin Macchiato - No Italics", icon_theme = "Catppuccin Macchiato" }
+zed = { theme = "Catppuccin Macchiato - No Italics" }
 vscode = { theme = "Catppuccin Macchiato", icon_theme = "catppuccin-macchiato" }
 eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/macchiato/catppuccin-macchiato-blue.yml" }
 yazi = { url = "https://github.com/catppuccin/yazi/raw/refs/heads/main/themes/macchiato/catppuccin-macchiato-blue.toml" }
@@ -114,7 +114,7 @@ bright_white = "#a5adcb"
 [variants.mocha]
 ghostty = { theme = "Catppuccin Mocha" }
 helix = { theme = "catppuccin_mocha" }
-zed = { theme = "Catppuccin Mocha - No Italics", icon_theme = "Catppuccin Mocha" }
+zed = { theme = "Catppuccin Mocha - No Italics" }
 vscode = { theme = "Catppuccin Mocha", icon_theme = "catppuccin-mocha" }
 eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/mocha/catppuccin-mocha-blue.yml" }
 yazi = { url = "https://github.com/catppuccin/yazi/raw/refs/heads/main/themes/mocha/catppuccin-mocha-blue.toml" }

@@ -3,7 +3,7 @@
 A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
 
 ```bash
-themectl install https://github.com/Themectl-Themes/catppuccin
+themectl install https://github.com/themectl/catppuccin
 ```
 
 ## Variants

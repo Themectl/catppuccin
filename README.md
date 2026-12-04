@@ -1,6 +1,6 @@
 # Catppuccin
 
-A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
+A [themectl](https://github.com/Nico-Mayer/themectl) theme.
 
 ```bash
 themectl install https://github.com/themectl/catppuccin
@@ -22,12 +22,7 @@ is bundled here.
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, vscode | theme name only |
+| ghostty, helix | theme name only |
 | zed | [catppuccin/zed](https://github.com/catppuccin/zed) |
-| eza | [catppuccin/eza](https://github.com/catppuccin/eza) |
 | yazi | [catppuccin/yazi](https://github.com/catppuccin/yazi) |
-| rio | [catppuccin/rio](https://github.com/catppuccin/rio) |
 | windows-terminal | [catppuccin/windows-terminal](https://github.com/catppuccin/windows-terminal) |
-
-`delta.gitconfig` is not a themectl integration. It ships here so a git config
-can include `~/.config/themectl/current/delta.gitconfig`.

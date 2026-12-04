@@ -5,17 +5,11 @@ appearance = "dark"
 [zed]
 source = "https://raw.githubusercontent.com/catppuccin/zed/v0.2.27/themes/catppuccin-no-italics-mauve.json"
 
-[vscode]
-extensions = ["Catppuccin.catppuccin-vsc", "Catppuccin.catppuccin-vsc-icons"]
-
 [variants.frappe]
 ghostty = { theme = "Catppuccin Frappe" }
 helix = { theme = "catppuccin_frappe" }
 zed = { theme = "Catppuccin Frappé - No Italics" }
-vscode = { theme = "Catppuccin Frappé", icon_theme = "catppuccin-frappe" }
-eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/frappe/catppuccin-frappe-blue.yml" }
 yazi = { source = "https://raw.githubusercontent.com/catppuccin/yazi/d62802be39210ea10e54b3e3b09735c6cb9e57c1/themes/frappe/catppuccin-frappe-blue.toml" }
-rio = { url = "https://github.com/catppuccin/rio/raw/refs/heads/main/themes/catppuccin-frappe.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/catppuccin/windows-terminal/refs/heads/main/frappe.json" }
 
 [variants.frappe.palette]
@@ -46,10 +40,7 @@ appearance = "light"
 ghostty = { theme = "Catppuccin Latte" }
 helix = { theme = "catppuccin_latte" }
 zed = { theme = "Catppuccin Latte - No Italics" }
-vscode = { theme = "Catppuccin Latte", icon_theme = "catppuccin-latte" }
-eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/latte/catppuccin-latte-blue.yml" }
 yazi = { source = "https://raw.githubusercontent.com/catppuccin/yazi/d62802be39210ea10e54b3e3b09735c6cb9e57c1/themes/latte/catppuccin-latte-blue.toml" }
-rio = { url = "https://github.com/catppuccin/rio/raw/refs/heads/main/themes/catppuccin-latte.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/catppuccin/windows-terminal/refs/heads/main/latte.json" }
 
 [variants.latte.palette]
@@ -79,10 +70,7 @@ bright_white = "#bcc0cc"
 ghostty = { theme = "Catppuccin Macchiato" }
 helix = { theme = "catppuccin_macchiato" }
 zed = { theme = "Catppuccin Macchiato - No Italics" }
-vscode = { theme = "Catppuccin Macchiato", icon_theme = "catppuccin-macchiato" }
-eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/macchiato/catppuccin-macchiato-blue.yml" }
 yazi = { source = "https://raw.githubusercontent.com/catppuccin/yazi/d62802be39210ea10e54b3e3b09735c6cb9e57c1/themes/macchiato/catppuccin-macchiato-blue.toml" }
-rio = { url = "https://github.com/catppuccin/rio/raw/refs/heads/main/themes/catppuccin-macchiato.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/catppuccin/windows-terminal/refs/heads/main/macchiato.json" }
 
 [variants.macchiato.palette]
@@ -112,10 +100,7 @@ bright_white = "#a5adcb"
 ghostty = { theme = "Catppuccin Mocha" }
 helix = { theme = "catppuccin_mocha" }
 zed = { theme = "Catppuccin Mocha - No Italics" }
-vscode = { theme = "Catppuccin Mocha", icon_theme = "catppuccin-mocha" }
-eza = { url = "https://raw.githubusercontent.com/catppuccin/eza/refs/heads/main/themes/mocha/catppuccin-mocha-blue.yml" }
 yazi = { source = "https://raw.githubusercontent.com/catppuccin/yazi/d62802be39210ea10e54b3e3b09735c6cb9e57c1/themes/mocha/catppuccin-mocha-blue.toml" }
-rio = { url = "https://github.com/catppuccin/rio/raw/refs/heads/main/themes/catppuccin-mocha.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/catppuccin/windows-terminal/refs/heads/main/mocha.json" }
 
 [variants.mocha.palette]

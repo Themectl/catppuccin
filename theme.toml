@@ -1,16 +1,14 @@
 #:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
 
-[defaults]
 appearance = "dark"
 
-[defaults.zed]
+[zed]
 source = "https://raw.githubusercontent.com/catppuccin/zed/v0.2.27/themes/catppuccin-no-italics-mauve.json"
 
-[defaults.vscode]
+[vscode]
 extensions = ["Catppuccin.catppuccin-vsc", "Catppuccin.catppuccin-vsc-icons"]
 
 [variants.frappe]
-wallpaper_sources = ["catppuccin/mocha"]
 ghostty = { theme = "Catppuccin Frappe" }
 helix = { theme = "catppuccin_frappe" }
 zed = { theme = "Catppuccin Frappé - No Italics" }
@@ -78,7 +76,6 @@ bright_cyan = "#179299"
 bright_white = "#bcc0cc"
 
 [variants.macchiato]
-wallpaper_sources = ["catppuccin/mocha"]
 ghostty = { theme = "Catppuccin Macchiato" }
 helix = { theme = "catppuccin_macchiato" }
 zed = { theme = "Catppuccin Macchiato - No Italics" }

@@ -10,10 +10,10 @@ themectl install https://github.com/themectl/catppuccin
 
 | variant | appearance |
 | --- | --- |
-| `catppuccin/latte` | light |
-| `catppuccin/frappe` | dark |
-| `catppuccin/macchiato` | dark |
-| `catppuccin/mocha` | dark |
+| `catppuccin:latte` | light |
+| `catppuccin:frappe` | dark |
+| `catppuccin:macchiato` | dark |
+| `catppuccin:mocha` | dark |
 
 ## Integrations
 
